@@ -1,8 +1,11 @@
 models/
 output*/
-dataset/
+dataset*/
 images/
 .src/
 .hf/
 .home/
 .pylibs/
+.env
+train_*.toml
+sample_prompts_*.txt
