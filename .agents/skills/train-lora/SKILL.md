@@ -50,7 +50,7 @@ Fill the toml from MODELS.md's recommended settings for the family, estimate VRA
 
 ### 6. Handoff: training
 
-A training run is long, so the user starts it. Run in two rounds, each three lines: the command (`./train.sh <trainer> train.toml`), the expected duration, and that the GPU must be free.
+A training run is long, so the user starts it. (For remote execution on Google Colab via `google-colab-cli`, follow [COLAB.md](COLAB.md) instead of Docker.) Run in two rounds, each three lines: the command (`./train.sh <trainer> train.toml`), the expected duration, and that the GPU must be free.
 
 1. **Smoke test**: one epoch. When the user reports back, check `output/train.log` for a finished run, a falling loss, and a sample image; then restore the real epoch count.
 2. **Full run**: wait for the user's report.
